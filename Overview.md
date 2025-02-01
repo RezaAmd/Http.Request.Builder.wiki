@@ -25,7 +25,7 @@ var response = await request.SendAsync();
 //Console.WriteLine($"{response.StatusCode} {response.Content}");
 ```
 
-## Configs
+## Another configs
 ```csharp
 var request = RequestBuilder.Create("YOUR_URL")
     .WithBearerToken("JWT_TOKEN")                 // <--- Authentication as bearer token here!
